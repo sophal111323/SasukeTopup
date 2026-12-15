@@ -1,0 +1,84 @@
+[
+  {
+    "orderNumber": "RT-SAR7KW5LZ7",
+    "chatId": "7301310227",
+    "messageId": 5,
+    "sentMap": {
+      "7301310227": 5
+    },
+    "gameName": "Garena Free Fire",
+    "itemName": "weekly lite",
+    "playerUid": "7529178137",
+    "serverId": null,
+    "playerNickname": "TheziesStore",
+    "amountUsd": 0.4,
+    "createdAtTime": "20:36:39",
+    "paidAtTime": "20:36:56",
+    "status": "FAILED",
+    "isRandomSpin": false,
+    "updatedAt": 1794663418767,
+    "failedAtTime": "20:36:58",
+    "error": "Invalid or revoked API key"
+  },
+  {
+    "orderNumber": "RT-KGTWPTKAGP",
+    "chatId": "7459182173",
+    "messageId": 9,
+    "sentMap": {
+      "7459182173": 9,
+      "7301310227": 10
+    },
+    "gameName": "Garena Free Fire",
+    "itemName": "weekly lite",
+    "playerUid": "7529178137",
+    "serverId": null,
+    "playerNickname": "TheziesStore",
+    "amountUsd": 0.4,
+    "createdAtTime": "20:39:24",
+    "paidAtTime": "20:40:05",
+    "status": "DELIVERED",
+    "isRandomSpin": false,
+    "updatedAt": 1794663631340,
+    "deliveredAtTime": "20:40:30"
+  },
+  {
+    "orderNumber": "RT-P5BZ8Y94C5",
+    "chatId": "7301310227",
+    "messageId": 4,
+    "sentMap": {
+      "7301310227": 4
+    },
+    "gameName": "Free Fire KH/MY/SG",
+    "itemName": "weekly lite",
+    "playerUid": "7529178137",
+    "serverId": null,
+    "playerNickname": "TMFㅤTheFyn",
+    "amountUsd": 0.4,
+    "createdAtTime": "15:15:06",
+    "paidAtTime": "15:15:22",
+    "status": "DELIVERED",
+    "isRandomSpin": false,
+    "updatedAt": 1797322537127,
+    "deliveredAtTime": "15:15:32",
+    "redeemCode": "weeklylitesg"
+  },
+  {
+    "orderNumber": "RT-6KDHMTVZQG",
+    "chatId": "7301310227",
+    "messageId": 5,
+    "sentMap": {
+      "7301310227": 5
+    },
+    "gameName": "FreeFire ផ្សងសំណាង",
+    "itemName": "ផ្សងសំណាង1000💎",
+    "playerUid": "7529178137",
+    "serverId": null,
+    "playerNickname": "TMFㅤTheFyn",
+    "amountUsd": 0.45,
+    "createdAtTime": "16:20:13",
+    "paidAtTime": "16:20:38",
+    "status": "SPIN_SPUN",
+    "isRandomSpin": true,
+    "updatedAt": 1797326973840
+  }
+]
